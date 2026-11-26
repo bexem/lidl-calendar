@@ -176,6 +176,15 @@ DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/big-toy-ev
 URL:https://www.lidl.co.uk/c/store/big-toy-event/a10081213
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10089956@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261203
+SUMMARY:Indoor and Outdoor Plants
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10089956
+URL:https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10089956
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A//www.lidl.co.uk/c/store/pet/a10088319@lidl-calendar
 DTSTAMP:20261119T164135Z
 DTSTART;VALUE=DATE:20261126
@@ -185,6 +194,15 @@ DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/pet/a10088
 URL:https://www.lidl.co.uk/c/store/pet/a10088319
 END:VEVENT
 BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/st-andrews-day/a10059161@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261203
+SUMMARY:St Andrews Day
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/st-andrews-day/a10059161
+URL:https://www.lidl.co.uk/c/store/st-andrews-day/a10059161
+END:VEVENT
+BEGIN:VEVENT
 UID:https%3A//www.lidl.co.uk/c/big-toy-event/a10106633@lidl-calendar
 DTSTAMP:20261119T164135Z
 DTSTART;VALUE=DATE:20261129
@@ -192,5 +210,68 @@ DTEND;VALUE=DATE:20261206
 SUMMARY:Big Toy Event
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/big-toy-event/a10106633
 URL:https://www.lidl.co.uk/c/big-toy-event/a10106633
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/car/a10076252@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261210
+SUMMARY:Car
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/car/a10076252
+URL:https://www.lidl.co.uk/c/store/car/a10076252
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/christmas-hosting/a10083445@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261210
+SUMMARY:Christmas Hosting
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/christmas-hosting/a10083445
+URL:https://www.lidl.co.uk/c/store/christmas-hosting/a10083445
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/indoor-outdoor-plants/a10088634@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261210
+SUMMARY:Indoor & Outdoor Plants
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/indoor-outdoor-plants/a10088634
+URL:https://www.lidl.co.uk/c/store/indoor-outdoor-plants/a10088634
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/parkside-diy/a10096708@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261210
+SUMMARY:Parkside DIY
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/parkside-diy/a10096708
+URL:https://www.lidl.co.uk/c/store/parkside-diy/a10096708
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/stainless-steel/a10088799@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261210
+SUMMARY:Stainless Steel
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/stainless-steel/a10088799
+URL:https://www.lidl.co.uk/c/store/stainless-steel/a10088799
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/adults-clothing/a10087855@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261213
+SUMMARY:Adults’ Clothing
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/adults-clothing/a10087855
+URL:https://www.lidl.co.uk/c/store/adults-clothing/a10087855
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/grinch-clothing/a10083442@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261213
+SUMMARY:Grinch Clothing
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/grinch-clothing/a10083442
+URL:https://www.lidl.co.uk/c/store/grinch-clothing/a10083442
 END:VEVENT
 END:VCALENDAR

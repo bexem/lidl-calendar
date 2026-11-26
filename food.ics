@@ -76,4 +76,13 @@ SUMMARY:Pick of the Week
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/pick-of-the-week/a10092198
 URL:https://www.lidl.co.uk/c/store/pick-of-the-week/a10092198
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/pick-of-the-week/a10103836@lidl-calendar
+DTSTAMP:20261126T175000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261210
+SUMMARY:Pick of the Week
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/pick-of-the-week/a10103836
+URL:https://www.lidl.co.uk/c/store/pick-of-the-week/a10103836
+END:VEVENT
 END:VCALENDAR
