@@ -355,4 +355,76 @@ SUMMARY:Grinch Clothing
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/grinch-clothing/a10083442
 URL:https://www.lidl.co.uk/c/store/grinch-clothing/a10083442
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/bathroom/a10095289@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261217
+SUMMARY:Bathroom
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/bathroom/a10095289
+URL:https://www.lidl.co.uk/c/store/bathroom/a10095289
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/christmas-toys/a10101718@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261217
+SUMMARY:Christmas Toys
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/christmas-toys/a10101718
+URL:https://www.lidl.co.uk/c/store/christmas-toys/a10101718
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10104320@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261217
+SUMMARY:Indoor and Outdoor Plants
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10104320
+URL:https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10104320
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/kids-clothes/a10092221@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261217
+SUMMARY:Kids’ Clothes
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/kids-clothes/a10092221
+URL:https://www.lidl.co.uk/c/store/kids-clothes/a10092221
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/pick-of-the-week/a10090370@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261217
+SUMMARY:Pick of the Week
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/pick-of-the-week/a10090370
+URL:https://www.lidl.co.uk/c/store/pick-of-the-week/a10090370
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/gifting/a10108286@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261220
+SUMMARY:Gifting
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/gifting/a10108286
+URL:https://www.lidl.co.uk/c/store/gifting/a10108286
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/kitchen/a10095027@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kitchen
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/kitchen/a10095027
+URL:https://www.lidl.co.uk/c/store/kitchen/a10095027
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/pet-gifts/a10084603@lidl-calendar
+DTSTAMP:20261204T064709Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261220
+SUMMARY:Pet Gifts
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/pet-gifts/a10084603
+URL:https://www.lidl.co.uk/c/store/pet-gifts/a10084603
+END:VEVENT
 END:VCALENDAR
