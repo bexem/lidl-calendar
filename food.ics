@@ -103,4 +103,22 @@ SUMMARY:Kitchen
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/kitchen/a10095027
 URL:https://www.lidl.co.uk/c/store/kitchen/a10095027
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/household/a10087763@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261224
+SUMMARY:Household
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/household/a10087763
+URL:https://www.lidl.co.uk/c/store/household/a10087763
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/pick-of-the-week/a10089839@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261225
+SUMMARY:Pick of the Week
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/pick-of-the-week/a10089839
+URL:https://www.lidl.co.uk/c/store/pick-of-the-week/a10089839
+END:VEVENT
 END:VCALENDAR

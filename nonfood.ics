@@ -328,4 +328,58 @@ SUMMARY:Pet Gifts
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/pet-gifts/a10084603
 URL:https://www.lidl.co.uk/c/store/pet-gifts/a10084603
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/kids-woodland-inspired-bedroom-furniture/a10095201@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261224
+SUMMARY:Kids’ Woodland-inspired Bedroom Furniture
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/kids-woodland-inspired-bedroom-furniture/a10095201
+URL:https://www.lidl.co.uk/c/kids-woodland-inspired-bedroom-furniture/a10095201
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/bathroom/a10101122@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bathroom
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/bathroom/a10101122
+URL:https://www.lidl.co.uk/c/store/bathroom/a10101122
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/bedroom/a10099863@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261224
+SUMMARY:Bedroom
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/bedroom/a10099863
+URL:https://www.lidl.co.uk/c/store/bedroom/a10099863
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/winter-essentials/a10104633@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261224
+SUMMARY:Winter Essentials
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/winter-essentials/a10104633
+URL:https://www.lidl.co.uk/c/store/winter-essentials/a10104633
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/cosy-loungewear-and-novelty-gifts/a10095025@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261227
+SUMMARY:Cosy Loungewear and Novelty Gifts
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/cosy-loungewear-and-novelty-gifts/a10095025
+URL:https://www.lidl.co.uk/c/store/cosy-loungewear-and-novelty-gifts/a10095025
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/diy/a10104630@lidl-calendar
+DTSTAMP:20261211T002931Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261227
+SUMMARY:DIY
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/diy/a10104630
+URL:https://www.lidl.co.uk/c/store/diy/a10104630
+END:VEVENT
 END:VCALENDAR
