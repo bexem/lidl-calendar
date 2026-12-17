@@ -499,4 +499,67 @@ SUMMARY:DIY
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/diy/a10104630
 URL:https://www.lidl.co.uk/c/store/diy/a10104630
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/household/a10099746@lidl-calendar
+DTSTAMP:20261217T143055Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261231
+SUMMARY:Household
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/household/a10099746
+URL:https://www.lidl.co.uk/c/store/household/a10099746
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/sewing/a10096316@lidl-calendar
+DTSTAMP:20261217T143055Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261231
+SUMMARY:Sewing
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/sewing/a10096316
+URL:https://www.lidl.co.uk/c/store/sewing/a10096316
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/wellbeing/a10071677@lidl-calendar
+DTSTAMP:20261217T143055Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261231
+SUMMARY:Wellbeing
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/wellbeing/a10071677
+URL:https://www.lidl.co.uk/c/store/wellbeing/a10071677
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/middle-of-lidl-sale/a10109082@lidl-calendar
+DTSTAMP:20261217T143055Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270102
+SUMMARY:Middle of Lidl Sale
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/middle-of-lidl-sale/a10109082
+URL:https://www.lidl.co.uk/c/store/middle-of-lidl-sale/a10109082
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/hogmanay/a10084812@lidl-calendar
+DTSTAMP:20261217T143055Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270103
+SUMMARY:Hogmanay
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/hogmanay/a10084812
+URL:https://www.lidl.co.uk/c/store/hogmanay/a10084812
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10088317@lidl-calendar
+DTSTAMP:20261217T143055Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270103
+SUMMARY:Indoor and Outdoor Plants
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10088317
+URL:https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10088317
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/lighting/a10081652@lidl-calendar
+DTSTAMP:20261217T143055Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270103
+SUMMARY:Lighting
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/lighting/a10081652
+URL:https://www.lidl.co.uk/c/store/lighting/a10081652
+END:VEVENT
 END:VCALENDAR
