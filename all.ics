@@ -562,4 +562,49 @@ SUMMARY:Lighting
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/lighting/a10081652
 URL:https://www.lidl.co.uk/c/store/lighting/a10081652
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/fitness/a10096707@lidl-calendar
+DTSTAMP:20261224T145914Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270107
+SUMMARY:Fitness
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/fitness/a10096707
+URL:https://www.lidl.co.uk/c/store/fitness/a10096707
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10104823@lidl-calendar
+DTSTAMP:20261224T145914Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270107
+SUMMARY:Indoor and Outdoor Plants
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10104823
+URL:https://www.lidl.co.uk/c/store/indoor-and-outdoor-plants/a10104823
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/winter-thermals/a10087855@lidl-calendar
+DTSTAMP:20261224T145914Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270107
+SUMMARY:Winter Thermals
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/winter-thermals/a10087855
+URL:https://www.lidl.co.uk/c/store/winter-thermals/a10087855
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/diy/a10093468@lidl-calendar
+DTSTAMP:20261224T145914Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270110
+SUMMARY:DIY
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/diy/a10093468
+URL:https://www.lidl.co.uk/c/diy/a10093468
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/kitchen-and-household/a10103723@lidl-calendar
+DTSTAMP:20261224T145914Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270110
+SUMMARY:Kitchen and Household
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/kitchen-and-household/a10103723
+URL:https://www.lidl.co.uk/c/store/kitchen-and-household/a10103723
+END:VEVENT
 END:VCALENDAR

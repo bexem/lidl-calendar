@@ -130,4 +130,13 @@ SUMMARY:Household
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/household/a10099746
 URL:https://www.lidl.co.uk/c/store/household/a10099746
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/kitchen-and-household/a10103723@lidl-calendar
+DTSTAMP:20261224T145914Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270110
+SUMMARY:Kitchen and Household
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/kitchen-and-household/a10103723
+URL:https://www.lidl.co.uk/c/store/kitchen-and-household/a10103723
+END:VEVENT
 END:VCALENDAR
