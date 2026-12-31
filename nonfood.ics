@@ -472,4 +472,40 @@ SUMMARY:DIY
 DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/diy/a10093468
 URL:https://www.lidl.co.uk/c/diy/a10093468
 END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/bedroom/a10086853@lidl-calendar
+DTSTAMP:20261231T153432Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270114
+SUMMARY:Bedroom
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/bedroom/a10086853
+URL:https://www.lidl.co.uk/c/store/bedroom/a10086853
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/store/bird-feeders/a10085657@lidl-calendar
+DTSTAMP:20261231T153432Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270114
+SUMMARY:Bird Feeders
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/store/bird-feeders/a10085657
+URL:https://www.lidl.co.uk/c/store/bird-feeders/a10085657
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/winter-essentials/a10110017@lidl-calendar
+DTSTAMP:20261231T153432Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270114
+SUMMARY:Winter Essentials
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/winter-essentials/a10110017
+URL:https://www.lidl.co.uk/c/winter-essentials/a10110017
+END:VEVENT
+BEGIN:VEVENT
+UID:https%3A//www.lidl.co.uk/c/harry-potter/a10026037@lidl-calendar
+DTSTAMP:20261231T153432Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270117
+SUMMARY:Harry Potter
+DESCRIPTION:Lidl GB special week. See: https://www.lidl.co.uk/c/harry-potter/a10026037
+URL:https://www.lidl.co.uk/c/harry-potter/a10026037
+END:VEVENT
 END:VCALENDAR
